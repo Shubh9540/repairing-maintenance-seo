@@ -1,0 +1,543 @@
+{
+  "common": {
+    "theme": {
+      "fontFamily": "Plus Jakarta Sans",
+      "displayFontFamily": "Plus Jakarta Sans"
+    }
+  },
+  "categories": {
+    "repairing-maintenance": {
+      "sections": {
+        "Hero": {
+          "variants": {
+            "repairing-maintenanceHero2": {
+              "eyebrow": "DEVICE REPAIR EXPERTS",
+              "headlineTop": "Reliable Repair for",
+              "headlineAccent": "All Your Devices",
+              "subtitle": "Expert diagnostics, genuine parts and fast service to get your devices back in perfect shape.",
+              "backgroundImage": "/repairing-maintenance/hero-repair.webp",
+              "backgroundImageAlt": "Technician repairing a smartphone on a bright electronics workbench",
+              "quickCategories": [
+                {
+                  "icon": "mobile",
+                  "label": "Mobile Repair"
+                },
+                {
+                  "icon": "laptop",
+                  "label": "Laptop Repair"
+                },
+                {
+                  "icon": "tablet",
+                  "label": "Tablet Repair"
+                },
+                {
+                  "icon": "computer",
+                  "label": "Computer Repair"
+                }
+              ],
+              "form": {
+                "title": "Enquiry Form",
+                "subtitle": "Get a quick repair quote for your device.",
+                "namePlaceholder": "Your Name",
+                "phonePlaceholder": "Phone Number",
+                "deviceTypePlaceholder": "Device Type",
+                "deviceTypes": [
+                  "Mobile Phone",
+                  "Laptop",
+                  "Tablet",
+                  "Desktop Computer",
+                  "Gaming Console",
+                  "Smartwatch",
+                  "Camera",
+                  "Accessories"
+                ],
+                "messagePlaceholder": "Your Message",
+                "submitLabel": "Send Enquiry",
+                "successMessage": "Thank you! Our repair team has received your enquiry and will call you back shortly.",
+                "errorMessage": "Please enter your name and phone number to submit."
+              }
+            }
+          }
+        },
+        "AboutUs": {
+          "variants": {
+            "repairing-maintenanceAboutUs2": {
+              "eyebrow": "ABOUT US",
+              "titleLine1": "Your Trusted Partner for",
+              "titleAccent": "Device Repair Services",
+              "description": "We provide professional and reliable repair solutions for a wide range of electronic devices. Our skilled technicians use quality parts and advanced tools to ensure fast, safe and long-lasting performance.",
+              "mainImage": "/repairing-maintenance/about-technician.webp",
+              "mainImageAlt": "Skilled technician performing precision repair on a smartphone",
+              "highlights": [
+                {
+                  "icon": "technicians",
+                  "label": "Skilled Technicians"
+                },
+                {
+                  "icon": "parts",
+                  "label": "Genuine Parts"
+                },
+                {
+                  "icon": "turnaround",
+                  "label": "Quick Turnaround"
+                }
+              ]
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "repairing-maintenanceServices2": {
+              "eyebrow": "OUR SERVICES",
+              "titleDark": "Comprehensive Device",
+              "titleAccent": "Repair Services",
+              "subtitle": "From smartphones to laptops, we offer expert repair solutions for all your electronic devices.",
+              "items": [
+                {
+                  "icon": "mobile",
+                  "title": "Mobile Repair",
+                  "description": "Screen, battery, camera and more.",
+                  "image": "/repairing-maintenance/service-mobile.webp",
+                  "alt": "Smartphone device ready for mobile repair"
+                },
+                {
+                  "icon": "laptop",
+                  "title": "Laptop Repair",
+                  "description": "Hardware, software and performance fixes.",
+                  "image": "/repairing-maintenance/service-laptop.webp",
+                  "alt": "Modern laptop computer for hardware and software repair"
+                },
+                {
+                  "icon": "tablet",
+                  "title": "Tablet Repair",
+                  "description": "Screen, charging and general repairs.",
+                  "image": "/repairing-maintenance/service-tablet.webp",
+                  "alt": "Tablet device for screen and charging port repair"
+                },
+                {
+                  "icon": "computer",
+                  "title": "Computer Repair",
+                  "description": "Desktop repair, upgrades and support.",
+                  "image": "/repairing-maintenance/service-computer.webp",
+                  "alt": "Desktop monitor and computer workstation"
+                },
+                {
+                  "icon": "accessory",
+                  "title": "Accessory Repair",
+                  "description": "Headphones, chargers and other accessories.",
+                  "image": "/repairing-maintenance/service-accessory.webp",
+                  "alt": "Wireless headphones and audio accessories"
+                },
+                {
+                  "icon": "console",
+                  "title": "Gaming Console Repair",
+                  "description": "Console diagnostics, port replacement and more.",
+                  "image": "/repairing-maintenance/service-console.webp",
+                  "alt": "Gaming console controller for repair and diagnostics"
+                },
+                {
+                  "icon": "smartwatch",
+                  "title": "Smartwatch Repair",
+                  "description": "Screen, battery and connectivity fixes.",
+                  "image": "/repairing-maintenance/service-smartwatch.webp",
+                  "alt": "Smartwatch wearable device for screen and battery replacement"
+                },
+                {
+                  "icon": "camera",
+                  "title": "Camera Repair",
+                  "description": "Lens, sensor and hardware repairs.",
+                  "image": "/repairing-maintenance/service-camera.webp",
+                  "alt": "Digital camera for lens and sensor servicing"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "repairing-maintenanceWhyChooseUs2": {
+              "eyebrow": "WHY CHOOSE US",
+              "titleDark": "Why Customers Trust Us for",
+              "titleAccent": "Device Repair",
+              "subtitle": "We combine expertise, genuine parts and reliable service to deliver a smooth and hassle-free repair experience.",
+              "features": [
+                {
+                  "icon": "technicians",
+                  "title": "Expert Technicians",
+                  "description": "Skilled and experienced repair professionals."
+                },
+                {
+                  "icon": "parts",
+                  "title": "Genuine Parts",
+                  "description": "High-quality and reliable replacements."
+                },
+                {
+                  "icon": "quick",
+                  "title": "Quick Service",
+                  "description": "Fast diagnostics and time-saving repairs."
+                },
+                {
+                  "icon": "warranty",
+                  "title": "Service Warranty",
+                  "description": "Assured quality with a reliable warranty."
+                }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "repairing-maintenanceTestimonials2": {
+              "eyebrow": "TESTIMONIALS",
+              "titleDark": "What Our",
+              "titleAccent": "Customers Say",
+              "subtitle": "Real experiences from our valued customers.",
+              "items": [
+                {
+                  "quote": "My phone had a screen issue, and they fixed it quickly and at a reasonable price. The service was professional and hassle-free.",
+                  "rating": 5,
+                  "name": "Rahul Sharma",
+                  "city": "New Delhi",
+                  "avatar": "/repairing-maintenance/avatar-1.webp",
+                  "avatarAlt": "Portrait of customer Rahul Sharma"
+                },
+                {
+                  "quote": "Excellent service! My laptop was running very slow, and now it works like new. Friendly staff and great support throughout.",
+                  "rating": 5,
+                  "name": "Pooja Verma",
+                  "city": "Noida",
+                  "avatar": "/repairing-maintenance/avatar-2.webp",
+                  "avatarAlt": "Portrait of customer Pooja Verma"
+                },
+                {
+                  "quote": "Very reliable and knowledgeable team. They diagnosed the issue quickly and completed the repair on time. Highly recommended!",
+                  "rating": 5,
+                  "name": "Amit Kapoor",
+                  "city": "Ghaziabad",
+                  "avatar": "/repairing-maintenance/avatar-3.webp",
+                  "avatarAlt": "Portrait of customer Amit Kapoor"
+                },
+                {
+                  "quote": "Got my tablet charging port replaced the same day. Transparent pricing and genuine spare parts made the whole process smooth.",
+                  "rating": 5,
+                  "name": "Neha Gupta",
+                  "city": "Gurgaon",
+                  "avatar": "/repairing-maintenance/avatar-4.webp",
+                  "avatarAlt": "Portrait of customer Neha Gupta"
+                },
+                {
+                  "quote": "My smartwatch battery was draining in hours. They replaced it in 40 minutes and gave a proper service warranty.",
+                  "rating": 5,
+                  "name": "Vikram Malhotra",
+                  "city": "Mumbai",
+                  "avatar": "/repairing-maintenance/avatar-5.webp",
+                  "avatarAlt": "Portrait of customer Vikram Malhotra"
+                },
+                {
+                  "quote": "Water-damaged my phone during travel and thought all data was lost. Their motherboard team recovered everything cleanly.",
+                  "rating": 5,
+                  "name": "Ananya Singh",
+                  "city": "Bangalore",
+                  "avatar": "/repairing-maintenance/avatar-6.webp",
+                  "avatarAlt": "Portrait of customer Ananya Singh"
+                }
+              ]
+            }
+          }
+        },
+        "Gallery": {
+          "variants": {
+            "repairing-maintenanceGallery2": {
+              "eyebrow": "OUR GALLERY",
+              "titleDark": "Device Repair",
+              "titleAccent": "Gallery",
+              "subtitle": "A look at our repair work, service process and facility.",
+              "items": [
+                {
+                  "image": "/repairing-maintenance/gallery-1.webp",
+                  "alt": "Technician repairing internal smartphone components with precision screwdriver",
+                  "caption": "Precision Smartphone Hardware Repair"
+                },
+                {
+                  "image": "/repairing-maintenance/gallery-2.webp",
+                  "alt": "Cracked smartphone display ready for glass replacement",
+                  "caption": "Cracked Display Diagnostics"
+                },
+                {
+                  "image": "/repairing-maintenance/gallery-3.webp",
+                  "alt": "Opening smartphone housing for screen and battery service",
+                  "caption": "Screen & Battery Replacement"
+                },
+                {
+                  "image": "/repairing-maintenance/gallery-4.webp",
+                  "alt": "Laptop hardware diagnostics and system calibration",
+                  "caption": "Laptop Diagnostics & Tuning"
+                },
+                {
+                  "image": "/repairing-maintenance/gallery-5.webp",
+                  "alt": "Micro-soldering and motherboard repair with tweezers",
+                  "caption": "Motherboard Micro-Soldering"
+                },
+                {
+                  "image": "/repairing-maintenance/gallery-6.webp",
+                  "alt": "Gaming console controller inspection and repair",
+                  "caption": "Gaming Console & Controller Repair"
+                },
+                {
+                  "image": "/repairing-maintenance/gallery-7.webp",
+                  "alt": "Smartwatch display and battery servicing",
+                  "caption": "Smartwatch & Wearable Service"
+                }
+              ]
+            }
+          }
+        },
+        "Pricing": {
+          "variants": {
+            "repairing-maintenancePricing2": {
+              "eyebrow": "SPARE PARTS & CHARGES",
+              "titleDark": "Device Spare Parts &",
+              "titleAccent": "Repair Charges",
+              "subtitle": "Transparent and competitive pricing for common spare parts and repairs.",
+              "columns": {
+                "sno": "S.No.",
+                "part": "Spare Part / Service",
+                "devices": "Applicable Devices",
+                "price": "Price (₹)"
+              },
+              "items": [
+                {
+                  "sno": "01",
+                  "icon": "battery",
+                  "part": "Battery Replacement",
+                  "devices": "Mobile / Tablet",
+                  "price": "₹ 1,499 Onwards"
+                },
+                {
+                  "sno": "02",
+                  "icon": "screen",
+                  "part": "Screen Replacement",
+                  "devices": "Mobile (All Models)",
+                  "price": "₹ 2,499 Onwards"
+                },
+                {
+                  "sno": "03",
+                  "icon": "charging",
+                  "part": "Charging Port Repair",
+                  "devices": "Mobile / Tablet",
+                  "price": "₹ 999 Onwards"
+                },
+                {
+                  "sno": "04",
+                  "icon": "camera",
+                  "part": "Camera Replacement",
+                  "devices": "Mobile",
+                  "price": "₹ 1,299 Onwards"
+                },
+                {
+                  "sno": "05",
+                  "icon": "speaker",
+                  "part": "Speaker Repair / Replacement",
+                  "devices": "Mobile / Tablet",
+                  "price": "₹ 799 Onwards"
+                },
+                {
+                  "sno": "06",
+                  "icon": "mic",
+                  "part": "Microphone Repair",
+                  "devices": "Mobile",
+                  "price": "₹ 799 Onwards"
+                },
+                {
+                  "sno": "07",
+                  "icon": "water",
+                  "part": "Water Damage Repair",
+                  "devices": "Mobile (Diagnostics + Repair)",
+                  "price": "₹ 1,999 Onwards"
+                },
+                {
+                  "sno": "08",
+                  "icon": "motherboard",
+                  "part": "Motherboard Repair",
+                  "devices": "Mobile (Selected Models)",
+                  "price": "₹ 3,499 Onwards"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "repairing-maintenanceFaq2": {
+              "eyebrow": "FAQS",
+              "titleDark": "Frequently Asked",
+              "titleAccent": "Questions",
+              "subtitle": "Find answers to some of the most common queries about our repair services.",
+              "sideCard": {
+                "titleLine1": "Have Any",
+                "titleAccent": "Questions?",
+                "description": "We're here to help you with all your device repair queries."
+              },
+              "items": [
+                {
+                  "question": "How long does a typical device repair take?",
+                  "answer": "Most common repairs, such as screen or battery replacement, can be completed within 30–60 minutes. More complex issues may take longer, and we'll keep you updated."
+                },
+                {
+                  "question": "Do you use genuine or original parts?",
+                  "answer": "Yes, we use genuine and high-grade OEM replacement parts to ensure durability, safety, and factory-level performance for your device."
+                },
+                {
+                  "question": "Is there a warranty on the repairs?",
+                  "answer": "Every repair comes with a service warranty covering both the replaced spare part and technician workmanship for complete peace of mind."
+                },
+                {
+                  "question": "Can you repair water-damaged devices?",
+                  "answer": "Yes, our technicians perform ultrasonic cleaning, corrosion removal, and board-level diagnostics to recover water-damaged smartphones, laptops, and tablets."
+                },
+                {
+                  "question": "Do I need to book an appointment for a repair?",
+                  "answer": "Walk-ins are always welcome, though submitting a quick enquiry helps us keep your required spare part ready for faster turnaround."
+                }
+              ]
+            }
+          }
+        },
+        "Locations": {
+          "variants": {
+            "repairing-maintenanceLocations2": {
+              "eyebrow": "OUR LOCATIONS",
+              "titleDark": "Device Repair Centers in",
+              "titleAccent": "Your City",
+              "prefix": "Device Repair Center in",
+              "cities": [
+                {
+                  "name": "Delhi",
+                  "href": "#"
+                },
+                {
+                  "name": "Gurgaon",
+                  "href": "#"
+                },
+                {
+                  "name": "Noida",
+                  "href": "#"
+                },
+                {
+                  "name": "Ghaziabad",
+                  "href": "#"
+                },
+                {
+                  "name": "Faridabad",
+                  "href": "#"
+                },
+                {
+                  "name": "Hyderabad",
+                  "href": "#"
+                },
+                {
+                  "name": "Mumbai",
+                  "href": "#"
+                },
+                {
+                  "name": "Bangalore",
+                  "href": "#"
+                },
+                {
+                  "name": "Chennai",
+                  "href": "#"
+                },
+                {
+                  "name": "Kolkata",
+                  "href": "#"
+                },
+                {
+                  "name": "Pune",
+                  "href": "#"
+                },
+                {
+                  "name": "Ahmedabad",
+                  "href": "#"
+                },
+                {
+                  "name": "Dubai",
+                  "href": "#"
+                },
+                {
+                  "name": "Singapore",
+                  "href": "#"
+                },
+                {
+                  "name": "London",
+                  "href": "#"
+                },
+                {
+                  "name": "New York",
+                  "href": "#"
+                },
+                {
+                  "name": "Toronto",
+                  "href": "#"
+                },
+                {
+                  "name": "Sydney",
+                  "href": "#"
+                },
+                {
+                  "name": "Melbourne",
+                  "href": "#"
+                },
+                {
+                  "name": "Paris",
+                  "href": "#"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "components": [
+        {
+          "key": "Hero",
+          "component": "repairing-maintenanceHero2"
+        },
+        {
+          "key": "AboutUs",
+          "component": "repairing-maintenanceAboutUs2"
+        },
+        {
+          "key": "Services",
+          "component": "repairing-maintenanceServices2"
+        },
+        {
+          "key": "WhyChooseUs",
+          "component": "repairing-maintenanceWhyChooseUs2"
+        },
+        {
+          "key": "Testimonials",
+          "component": "repairing-maintenanceTestimonials2"
+        },
+        {
+          "key": "Gallery",
+          "component": "repairing-maintenanceGallery2"
+        },
+        {
+          "key": "Pricing",
+          "component": "repairing-maintenancePricing2"
+        },
+        {
+          "key": "Faq",
+          "component": "repairing-maintenanceFaq2"
+        },
+        {
+          "key": "Locations",
+          "component": "repairing-maintenanceLocations2"
+        }
+      ]
+    }
+  }
+}
